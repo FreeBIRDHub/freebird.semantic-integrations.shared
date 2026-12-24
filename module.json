@@ -1,0 +1,131 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "row_selector": "whole file from database_export(14)/smcubes_artefacts",
+      "rows_expected": 17,
+      "rows_written": 17,
+      "semantic_type": "mapping_definition",
+      "sha256": "5c331a36fe8f603be814434abf017359607badaa2b862f06d0c70e9cabf81d52",
+      "source_file": "artefacts/smcubes_artefacts/mapping_definition.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "row_selector": "whole file from database_export(14)/smcubes_artefacts",
+      "rows_expected": 9,
+      "rows_written": 9,
+      "semantic_type": "member_mapping",
+      "sha256": "33caef198924e9e017c46138fa1c09a5720254543b2d31d4cb8f860ca41420cc",
+      "source_file": "artefacts/smcubes_artefacts/member_mapping.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping_item.csv",
+      "row_selector": "whole file from database_export(14)/smcubes_artefacts",
+      "rows_expected": 52,
+      "rows_written": 52,
+      "semantic_type": "member_mapping_item",
+      "sha256": "b882d09aebdd33ced476b0a19485aa6df471958e702fa502e58597d5660183c7",
+      "source_file": "artefacts/smcubes_artefacts/member_mapping_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "row_selector": "whole file from database_export(14)/smcubes_artefacts",
+      "rows_expected": 17,
+      "rows_written": 17,
+      "semantic_type": "variable_mapping",
+      "sha256": "34d4d40661eadc0def35a0096252b57bfe20f982abbd3f59776ac392b63222a0",
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv",
+      "row_selector": "whole file from database_export(14)/smcubes_artefacts",
+      "rows_expected": 31,
+      "rows_written": 31,
+      "semantic_type": "variable_mapping_item",
+      "sha256": "64ea34e772225087d0e9e7404cbedbf8352d0c2c450d7b61bfdb9af8718b9d64",
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_set_mapping.csv",
+      "row_selector": "whole file from database_export(14)/smcubes_artefacts",
+      "rows_expected": 3,
+      "rows_written": 3,
+      "semantic_type": "variable_set_mapping",
+      "sha256": "f970a85253e96548ffc994fd01cd2875fb86fa15908020091a85b4a076eb1421",
+      "source_file": "artefacts/smcubes_artefacts/variable_set_mapping.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "63f645752f72b8eb134ae30d8d073daaa413138c",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.semantic-integrations.shared"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "9e8db3f50fd539bf46e8da2987dafacdb1e7805a",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.semantic-integrations.shared"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.semantic-integrations.shared",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "module_id": "freebird.semantic-integrations.shared",
+  "module_type": "semantic_integrations",
+  "notes": [
+    "Mapping definitions and reusable mapping rows shared by reports.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.semantic-integrations.shared v0.9.8 (3bdf34bf722e), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: content unchanged; dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "87ad131180dbcebda0e0616a41d192b6ac9151f4",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.semantic-integrations.shared"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.shared"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}

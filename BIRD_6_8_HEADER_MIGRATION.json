@@ -1,0 +1,151 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "820ef704f62e9ce063b44506b95dea119a0439a7",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/variable_mapping_item.csv",
+      "rows": 31,
+      "old_header": [
+        "ID",
+        "VARIABLE_MAPPING_ID",
+        "VARIABLE_ID",
+        "IS_SOURCE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "VARIABLE_MAPPING_ID",
+        "VARIABLE_ID",
+        "IS_SOURCE",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "0ce45bead91a44b4903dda7627c9a991ccf994d525a29de1c1ca06ea2b7a5d95",
+      "sha256": "b11f6ae67ab38a1c422decf34c1d8873590e78be41122f2954605cc96fe0b14f"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "rows": 17,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MAPPING_ID",
+        "NAME",
+        "MAPPING_TYPE",
+        "CODE",
+        "ALGORITHM",
+        "MEMBER_MAPPING_ID",
+        "VARIABLE_MAPPING_ID",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MAPPING_ID",
+        "NAME",
+        "MAPPING_TYPE",
+        "CODE",
+        "ALGORITHM",
+        "MEMBER_MAPPING_ID",
+        "VARIABLE_MAPPING_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "cac140cecea561ca852d170740450850f03819c83ddcd2122904e5f5431669fd",
+      "sha256": "19cd0d816532f5c11d15606de397a3bd128d54e393debe4994e238aa64a29d8a"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "rows": 17,
+      "old_header": [
+        "VARIABLE_MAPPING_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "VARIABLE_MAPPING_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "CODE",
+        "NAME",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "f18f5090c0e79c53a0c866ba6e8f3a71565aa750c13c684c6d85b7608c745806",
+      "sha256": "b1ae3b6cce9b752a7d8ff6bf0cb109bb559dcb83496f0684bc23116509f39ea1"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/member_mapping_item.csv",
+      "rows": 52,
+      "old_header": [
+        "ID",
+        "MEMBER_MAPPING_ID",
+        "MEMBER_MAPPING_ROW",
+        "VARIABLE_ID",
+        "IS_SOURCE",
+        "MEMBER_ID",
+        "VALID_FROM",
+        "VALID_TO",
+        "MEMBER_HIERARCHY"
+      ],
+      "header": [
+        "ID",
+        "MEMBER_MAPPING_ID",
+        "MEMBER_MAPPING_ROW",
+        "VARIABLE_ID",
+        "IS_SOURCE",
+        "MEMBER_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "da76c97327a0014427715d3d89a695df7be5b3242a7f957398d96ec744a80e60",
+      "sha256": "2858d84551294359a4013b136a1ec01637578687bc0d67b2fabf4a9786a71470"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "rows": 9,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_MAPPING_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_MAPPING_ID",
+        "NAME",
+        "CODE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "19db281fc1af6f250ddfa998affebfed5a7b8a9df5ada0d884a795257700155a",
+      "sha256": "b33540924ba2bfed0b7064a367f8be72dd8ad7689b469103744b3e4e6a6b5556"
+    }
+  ],
+  "archived_removed_values": [
+    {
+      "file": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "row": 10,
+      "column": "DESCRIPTION",
+      "value": "Report-scoped mapping for FINREP F04.01 and F05.01 at release 4.3."
+    },
+    {
+      "file": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "row": 10,
+      "column": "DESCRIPTION",
+      "value": "Scoped FINREP 4.3 product-factor bridge for F04.01 and F05.01."
+    },
+    {
+      "file": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "row": 2,
+      "column": "DESCRIPTION",
+      "value": "Evidence-reviewed qAFF product extraction. Targets only TYP_INSTRMNT; retired 3.5 co-factor outputs are intentionally not propagated."
+    }
+  ],
+  "compatibility_notes": []
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "copied_on": "2026-11-18",
+  "version": "v0.9.0",
+  "repository": "FreeBIRDHub/freebird.eil67.semantic-integrations.shared",
+  "source": {
+    "repository_url": "https://github.com/RBirdwatcher/freebird.eil67.semantic-integrations.shared",
+    "ref": "v9.7.0",
+    "commit": "820ef704f62e9ce063b44506b95dea119a0439a7",
+    "version": "v9.7.0"
+  },
+  "history_preserved": true,
+  "csv_content_unchanged": true,
+  "scope": "Workspace and transitive module manifest dependencies"
+}

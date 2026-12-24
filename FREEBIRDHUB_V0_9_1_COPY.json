@@ -1,0 +1,11 @@
+{
+  "version": "v0.9.1",
+  "source_repository": "https://github.com/RBirdwatcher/freebird.eil67.semantic-integrations.shared",
+  "source_branch": "feat/match_ecb_file_headers",
+  "source_commit": "8cf11863def7a760e1dded3bddd0b0b794d1d0ae",
+  "source_content_version": "v9.7.0-ecb68.1",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.semantic-integrations.shared",
+  "previous_target_commit": "4928ff352ad148bedb308c6b77f16854f2ebac9c",
+  "copied_on": "2026-11-18",
+  "content_policy": "CSV, code and fixture bytes retained; release metadata, dependency pins and report-package versions updated."
+}
